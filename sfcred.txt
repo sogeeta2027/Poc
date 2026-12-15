@@ -1,0 +1,6 @@
+3MVG9XgkMlifdwVA2cbfMp1wUuxuQlBs2PEu.k3SRd6Ma1uOa_2TgXi6w0tBTZovWtqvYuP0Zlg9Ie7irxpCP
+C:\Users\sogeeta\Desktop\mulesoft-sfdc-jwt.jks
+mulesoft-sfdc-jwt
+mule_sa_ddsrequest1@nomail.ca.gov.cares300
+https://login.salesforce.com/services/oauth2/token
+https://cwscares--cares300.sandbox.my.salesforce-setup.com/
