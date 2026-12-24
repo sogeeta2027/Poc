@@ -82,3 +82,10 @@ Format-Table -AutoSize -Wrap
 
 Get-Item "$env:USERPROFILE\AnypointStudio-7.25.0-win64.zip" |
 Select-Object FullName,Length
+
+
+Get-ChildItem $env:USERPROFILE -Directory -Filter "*Anypoint*"
+ 
+Get-ChildItem $env:USERPROFILE -File -Filter "*Anypoint*.zip" -Recurse -ErrorAction SilentlyContinue |
+Select-Object FullName,Length
+ 
