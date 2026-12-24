@@ -66,4 +66,11 @@ Sort-Object Length -Descending |
 Select-Object -First 20 FullName,
 @{Name="SizeGB";Expression={[math]::Round($_.Length/1GB,2)}} |
 Format-Table -AutoSize
+
+Get-ChildItem $env:USERPROFILE -File -Recurse -Force -ErrorAction SilentlyContinue |
+Sort-Object Length -Descending |
+Select-Object -First 20 FullName,
+@{Name="SizeMB";Expression={[math]::Round($_.Length/1MB,2)}} |
+Format-Table -AutoSize
+ 
  
