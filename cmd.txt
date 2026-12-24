@@ -17,3 +17,8 @@ ForEach-Object {
     }
 } | Sort-Object SizeGB -Descending |
 Format-Table -AutoSize
+
+DISM /Online /Cleanup-Image /AnalyzeComponentStore
+
+Get-ChildItem C:\Windows\Temp -Recurse -File -ErrorAction SilentlyContinue |
+Measure-Object Length -Sum
