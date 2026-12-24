@@ -79,3 +79,6 @@ Select-Object -First 15 Name,
 @{N="SizeMB";E={[math]::Round($_.Length/1MB,2)}},
 @{N="Folder";E={$_.DirectoryName}} |
 Format-Table -AutoSize -Wrap
+
+Get-Item "$env:USERPROFILE\AnypointStudio-7.25.0-win64.zip" |
+Select-Object FullName,Length
