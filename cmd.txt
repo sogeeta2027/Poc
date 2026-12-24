@@ -40,22 +40,24 @@ Get-ChildItem "$env:TEMP" -Force -ErrorAction SilentlyContinue |
 Measure-Object Length -Sum
  
  
- $folders = @(
-"$env:USERPROFILE\Downloads",
-"$env:USERPROFILE\Desktop",
-"$env:USERPROFILE\Documents",
-"$env:USERPROFILE\.eclipse",
-"$env:USERPROFILE\.vscode",
-"$env:USERPROFILE\.copilot"
+$folders = @(
+   "Downloads",
+   "Desktop",
+   "Documents",
+   ".eclipse",
+   ".vscode",
+   ".copilot"
 )
-foreach ($folder in $folders) {
-    if (Test-Path $folder) {
-        $size = (Get-ChildItem $folder -Recurse -File -ErrorAction SilentlyContinue |
-        Measure-Object Length -Sum).Sum
-        [PSCustomObject]@{
-            Folder = $folder
-            SizeGB = [math]::Round($size / 1GB, 2)
-        }
-    }
-} | Format-Table -AutoSize
+$result = foreach ($name in $folders) {
+   $path = Join-Path $env:USERPROFILE $name
+   if (Test-Path $path) {
+       $size = (Get-ChildItem $path -Recurse -File -ErrorAction SilentlyContinue |
+                Measure-Object -Property Length -Sum).Sum
+       [PSCustomObject]@{
+           Folder = $name
+           SizeGB = [math]::Round($size / 1GB, 2)
+       }
+   }
+}
+$result | Sort-Object SizeGB -Descending | Format-Table -AutoSize
  
