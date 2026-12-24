@@ -22,3 +22,20 @@ DISM /Online /Cleanup-Image /AnalyzeComponentStore
 
 Get-ChildItem C:\Windows\Temp -Recurse -File -ErrorAction SilentlyContinue |
 Measure-Object Length -Sum
+
+
+$env:USERPROFILE
+ 
+Get-ChildItem "$env:USERPROFILE" -Force |
+ForEach-Object {
+    $size = (Get-ChildItem $_.FullName -Recurse -File -ErrorAction SilentlyContinue |
+    Measure-Object Length -Sum).Sum
+    [PSCustomObject]@{
+        Folder = $_.Name
+        SizeGB = [math]::Round($size / 1GB, 2)
+    }
+} | Sort-Object SizeGB -Descending | Format-Table -AutoSize
+ 
+Get-ChildItem "$env:TEMP" -Force -ErrorAction SilentlyContinue |
+Measure-Object Length -Sum
+ 
