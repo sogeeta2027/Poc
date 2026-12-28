@@ -1,1 +1,4 @@
-
+jdbc:postgresql://cares-aurora-postgresql-dev.cluster-chwsfrooshpo.us-west-2.rds.amazonaws.com:5432/interface_logging_cares300
+cares_interface
+interface_ddluser_cares300
+EpjbT62V4Oozq5napXNv
