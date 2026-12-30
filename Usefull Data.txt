@@ -1,0 +1,25 @@
+https://repository.mulesoft.org/nexus/repository/studio-releases-orbit/org/mule/tooling/studio-runtimes
+
+mule_sa_ddsrequest1@nomail.ca.gov.cares300
+
+Anypoint platform
+https://anypoint.mulesoft.com/home/organizations/36768cb3-6e66-4978-8920-fc7358937bdf/
+
+Security@9162634164
+
+souptikdas22
+ilikePorshe@9088
+
+3MVG9XgkMlifdwVA2cbfMp1wUuxuQlBs2PEu.k3SRd6Ma1uOa_2TgXi6w0tBTZovWtqvYuP0Zlg9Ie7irxpCP
+
+
+C:\Users\sogeeta\Desktop\mulesoft-sfdc-jwt.jks
+mulesoft-sfdc-jwt
+mule_sa_ddsrequest1@nomail.ca.gov.cares300
+https://login.salesforce.com/services/oauth2/token
+https://cwscares--cares300.sandbox.my.salesforce-setup.com
+
+https://http://login.5.cares.cwds.ca.gov/
+I}=,Yuskhw1?^9Z-n3
+
+https://cwscares--cares300.sandbox.my.salesforce.com/FFPSAvforcesite
